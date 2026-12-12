@@ -43,12 +43,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.24.29-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.24.29-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.24.29-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.24.29-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.24.30-PM.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -71,11 +68,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.13.12-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.13.12-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.13.13-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-3.13.13-PM.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -98,12 +93,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 7000,
     "rating": 4.6,
     "reviewCount": 68,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3463-3-1-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3463-3-1-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-2.59.46-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-2.59.46-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-2.59.47-PM.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -153,11 +145,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8500,
     "rating": 4.6,
     "reviewCount": 64,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-2.30.31-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-2.30.31-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-2.30.32-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-2.30.32-PM.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -180,13 +170,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 70000,
     "rating": 4.7,
     "reviewCount": 41,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.46.23-AM-3.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.46.23-AM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.46.23-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.46.23-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.46.24-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.46.24-AM.webp"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "2 Years Official Warranty",
@@ -209,12 +195,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.37.37-AM-2.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.37.37-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.37.38-AM-1-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.37.38-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.37.37-AM-1-1.webp"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -237,12 +220,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.29.40-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.29.40-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.29.40-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.29.41-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.29.40-AM-1.webp"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -265,9 +245,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 38500,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.24.04-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.24.04-AM.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -290,11 +270,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.16.54-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.16.54-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.16.54-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-1.16.54-AM-2.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -317,12 +295,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.52.17-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.52.17-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.52.17-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.52.16-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.52.16-AM.webp"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -345,11 +320,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.44.52-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.44.52-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.44.53-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.44.54-AM.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -372,12 +345,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.12.04-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.12.04-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.12.05-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.12.05-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.12.05-AM-2.webp"
+      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -400,12 +370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.10.05-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.10.05-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.10.06-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.10.06-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.10.06-AM.webp"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -428,12 +395,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 100000,
     "rating": 4.7,
     "reviewCount": 55,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.07.21-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.07.21-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.07.21-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.07.22-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.07.22-AM-1.webp"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -456,12 +420,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 70000,
     "rating": 4.7,
     "reviewCount": 41,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.06.10-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.06.10-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.06.10-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.06.10-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.06.11-AM.webp"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -484,12 +445,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.04.19-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.04.19-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.04.20-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.04.19-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.04.19-AM-1.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -512,10 +470,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16000,
     "rating": 4.6,
     "reviewCount": 44,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.02.51-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1546776310-eef45dd6d63c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.02.51-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.02.52-AM.webp"
+      "https://images.unsplash.com/photo-1546776310-eef45dd6d63c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -538,12 +495,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.00.20-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.00.20-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.00.20-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.00.20-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-23-at-12.00.21-AM.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -566,12 +520,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.43.46-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.43.46-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.43.47-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.43.47-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.43.48-PM.webp"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -594,12 +545,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.42.51-PM-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.42.51-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.42.53-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.42.51-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.42.54-PM.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -622,13 +570,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.22.16-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.22.16-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.22.17-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.22.18-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.22.19-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-11.22.19-PM-1.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -651,12 +595,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 21000,
     "rating": 4.6,
     "reviewCount": 62,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.21.23-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.21.23-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.21.24-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.21.24-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.21.24-PM.webp"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -679,12 +620,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 30000,
     "rating": 4.6,
     "reviewCount": 38,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.20.56-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.20.56-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.20.56-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.20.57-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.20.57-PM-1.webp"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -707,11 +645,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.50.01-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.50.01-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.50.02-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.50.02-PM.webp"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -734,12 +670,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.51.19-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.51.19-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.51.19-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.51.19-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.51.19-PM-3.webp"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -762,12 +695,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 85000,
     "rating": 4.7,
     "reviewCount": 48,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.52.15-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.52.15-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.52.16-PM-1-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.52.15-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.52.16-PM.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -790,12 +720,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.56.26-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.56.26-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.56.27-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.56.27-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-8.56.27-PM.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -818,12 +745,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/IMG_3261-2-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_3261-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_3263-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_3262-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_3264-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -846,12 +770,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 51000,
     "rating": 4.7,
     "reviewCount": 29,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.56-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.56-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.57-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.57-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.57-PM.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -874,12 +795,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 49500,
     "rating": 4.7,
     "reviewCount": 33,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.17-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.17-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.16-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.16-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.03.16-PM-1.webp"
+      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -902,13 +820,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.53-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.53-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.53-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.54-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.54-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.54-PM-2.webp"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -931,12 +845,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 75000,
     "rating": 4.7,
     "reviewCount": 59,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.20-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.20-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.21-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.21-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-06-at-9.02.21-PM.webp"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -959,12 +870,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24000,
     "rating": 4.6,
     "reviewCount": 54,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM-3.webp"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -987,12 +895,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 62000,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.39.50-PM-4.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.39.50-PM-4.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.39.50-PM-1-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.39.50-PM-2-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.39.50-PM-3-1.webp"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1015,12 +920,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 48000,
     "rating": 4.7,
     "reviewCount": 37,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-1.06.40-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-1.06.40-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-1.06.40-AM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-1.06.40-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-1.06.40-AM-1.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1043,13 +945,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 32000,
     "rating": 4.7,
     "reviewCount": 64,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.59.49-AM-5.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.59.49-AM-5.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.59.49-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.59.49-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.59.49-AM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.59.49-AM-4.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1072,12 +970,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 21000,
     "rating": 4.6,
     "reviewCount": 62,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.57.06-AM-4.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.57.06-AM-4.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.57.06-AM-2-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.57.06-AM-3-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.57.06-AM-1-1.webp"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1100,12 +995,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 19000,
     "rating": 4.6,
     "reviewCount": 36,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.55.08-AM-4.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.55.08-AM-4.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.55.08-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.55.08-AM-3-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.55.08-AM-1-1.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1128,12 +1020,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28500,
     "rating": 4.6,
     "reviewCount": 42,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.54.12-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.54.12-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.54.12-AM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.54.12-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.54.12-AM-2.webp"
+      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1156,11 +1045,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 21000,
     "rating": 4.6,
     "reviewCount": 62,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.53.25-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.53.25-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.53.25-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.53.25-AM-1.webp"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1183,11 +1070,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.52.26-AM-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.52.26-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.52.27-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.52.27-AM.webp"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1210,11 +1095,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.30.46-AM-4.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.30.46-AM-4.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.30.46-AM-1-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.30.46-AM-2-1.webp"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1237,12 +1120,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.35.15-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.35.15-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.35.15-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.35.15-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.35.15-AM-3.webp"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1265,12 +1145,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.48.18-AM-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.48.18-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.48.18-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.48.18-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.48.19-AM.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1293,11 +1170,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.45.38-AM-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.45.38-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.45.38-AM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.45.38-AM-2.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1320,12 +1195,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 42000,
     "rating": 4.7,
     "reviewCount": 53,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.43.59-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.43.59-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.43.59-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.43.59-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.43.59-AM-3.webp"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1348,11 +1220,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 30000,
     "rating": 4.6,
     "reviewCount": 38,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.39.55-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.39.55-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.39.55-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.39.55-AM-1.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1375,12 +1245,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 22000,
     "rating": 4.6,
     "reviewCount": 28,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.33.55-AM-4.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.33.55-AM-4.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.33.55-AM-3-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.33.55-AM-1-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.33.55-AM-2-1.webp"
+      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1403,11 +1270,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.27.47-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.27.47-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.27.47-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.27.47-AM-2.webp"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1430,12 +1295,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.11.06-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.11.06-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.11.05-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.11.07-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-02-22-at-8.11.06-PM-1.webp"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1458,12 +1320,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24999,
     "rating": 4.6,
     "reviewCount": 66,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.24.45-AM-3.webp"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1486,9 +1345,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.39-PM-2.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.39-PM-2.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1511,9 +1370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.39-PM-1-2.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.39-PM-1-2.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1536,9 +1395,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.39-PM-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.39-PM-1.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1561,9 +1420,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.38-PM-1-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.38-PM-1-1.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1586,9 +1445,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.38-PM-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-15-at-2.44.38-PM-1.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1611,12 +1470,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 67000,
     "rating": 4.7,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-11-at-5.27.16-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-11-at-5.27.16-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-11-at-5.27.16-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-11-at-5.27.15-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-11-at-5.27.14-PM.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1639,13 +1495,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.42.18-PM-5.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.42.18-PM-5.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.42.18-PM-4-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.42.18-PM-3-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.42.18-PM-2-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-21-at-10.42.18-PM-1-1.webp"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1668,12 +1520,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-1.55.43-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-1.55.43-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-1.55.43-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-1.55.43-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-1.55.43-PM-1.webp"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1696,12 +1545,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 23000,
     "rating": 4.6,
     "reviewCount": 41,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.03.49-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.03.49-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.03.49-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.03.49-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.03.49-PM-3.webp"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1724,13 +1570,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.07.02-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.07.02-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.07.02-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.07.02-PM-4.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.07.02-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.07.02-PM-2.webp"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1753,12 +1595,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.47.12-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.47.12-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.47.12-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.47.12-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.47.12-PM-1.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1781,13 +1620,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 60000,
     "rating": 4.7,
     "reviewCount": 52,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.52.10-PM-4-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.52.10-PM-4-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.52.10-PM-3-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.52.10-PM-2-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.52.10-PM-1-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-2.52.10-PM-5.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1810,11 +1645,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-3.01.31-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-3.01.31-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-3.01.31-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-25-at-3.01.31-PM-1.webp"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1837,11 +1670,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.40.11-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.40.11-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.40.11-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.40.11-PM-1.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1864,12 +1695,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 10000,
     "rating": 4.6,
     "reviewCount": 60,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.42.18-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.42.18-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.42.18-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.42.19-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.42.18-PM-1.webp"
+      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1892,11 +1720,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.44.42-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.44.42-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.44.42-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.44.42-PM-1.webp"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1919,13 +1745,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.45.55-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.45.55-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.45.55-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.45.55-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.45.55-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.45.55-PM-4.webp"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1948,12 +1770,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24000,
     "rating": 4.6,
     "reviewCount": 54,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.47.16-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.47.16-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.47.16-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.47.16-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.47.16-PM-3.webp"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1976,13 +1795,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 42000,
     "rating": 4.7,
     "reviewCount": 53,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.48.32-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.48.32-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.48.32-PM-4.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.48.32-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.48.32-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.48.32-PM-1.webp"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2005,12 +1820,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24000,
     "rating": 4.6,
     "reviewCount": 54,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.50.22-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.50.22-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.50.22-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.50.22-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.50.22-PM-1.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2033,12 +1845,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 23000,
     "rating": 4.6,
     "reviewCount": 41,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.51.58-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.51.58-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.51.58-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.51.58-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.51.58-PM-1.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2061,12 +1870,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.52.50-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.52.50-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.52.50-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.52.50-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.52.50-PM-3.webp"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2089,12 +1895,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.54.01-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.54.01-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.54.01-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.54.01-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-5.54.04-PM.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2117,11 +1920,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16000,
     "rating": 4.6,
     "reviewCount": 44,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-6.24.19-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-6.24.19-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-6.24.19-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-6.24.19-PM-1.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2144,11 +1945,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 10000,
     "rating": 4.6,
     "reviewCount": 60,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-6.29.59-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-6.29.59-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-6.29.59-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-30-at-6.29.59-PM-1.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2171,11 +1970,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-6.39.19-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-6.39.19-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-6.39.18-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-6.39.17-PM.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2198,11 +1995,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.02.28-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.02.28-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.00.03-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.00.03-PM.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2225,11 +2020,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16500,
     "rating": 4.6,
     "reviewCount": 27,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.16.06-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.16.06-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.16.06-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.16.06-PM-1.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2252,10 +2045,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.25.47-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.25.47-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-31-at-7.25.47-PM-1.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2278,12 +2070,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 65000,
     "rating": 4.7,
     "reviewCount": 70,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.17.46-PM-2.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.17.46-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.17.46-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.17.46-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.17.46-PM-3.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2306,12 +2095,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.31.03-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.31.03-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.31.03-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.31.03-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-03-at-4.31.03-PM-1.webp"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2334,11 +2120,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-07-at-7.19.26-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-07-at-7.19.26-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-07-at-7.19.26-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-07-at-7.19.26-PM-1.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2361,11 +2145,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.29.49-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.29.49-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.29.49-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.29.49-PM-1.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2388,11 +2170,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.34.59-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.34.59-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.34.59-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.34.59-PM-1.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2415,11 +2195,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.41.33-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.41.33-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.41.33-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.41.33-PM-1.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2442,12 +2220,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.55.01-PM-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.55.01-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.55.01-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.55.01-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-5.55.01-PM-3.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2470,12 +2245,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.09.22-PM-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.09.22-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.09.22-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.09.22-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.09.22-PM-3.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2498,13 +2270,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.40.52-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.40.52-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.40.53-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.40.53-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.40.53-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.40.52-PM-1.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2527,11 +2295,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.51.05-PM-2.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.51.05-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.51.05-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-6.51.05-PM.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2554,11 +2320,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-7.03.51-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-7.03.51-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-7.03.51-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-7.03.51-PM-1.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2581,11 +2345,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 9500,
     "rating": 4.6,
     "reviewCount": 30,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-7.09.32-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-7.09.32-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-7.09.32-PM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-7.09.32-PM-2.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2608,12 +2370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 10000,
     "rating": 4.6,
     "reviewCount": 60,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-8.51.07-PM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-8.51.07-PM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-8.51.07-PM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-8.51.07-PM-3.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2026-01-13-at-8.51.07-PM-1.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2636,12 +2395,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6617-2.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6617-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6618-2.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6616-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6615.jpg"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -2664,9 +2420,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 38500,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-1.24.04-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-1.24.04-AM.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2689,12 +2445,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.52.17-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.52.17-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.52.17-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.52.16-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.52.16-AM.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2717,11 +2470,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.44.52-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.44.52-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.44.53-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.44.54-AM.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -2744,12 +2495,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 100000,
     "rating": 4.7,
     "reviewCount": 55,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.07.21-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.07.21-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.07.21-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.07.22-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.07.22-AM-1.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2772,12 +2520,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 70000,
     "rating": 4.7,
     "reviewCount": 41,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.06.10-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.06.10-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.06.10-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.06.10-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.06.11-AM.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2800,12 +2545,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.04.19-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.04.19-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.04.20-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.04.19-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.04.19-AM-1.webp"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2828,12 +2570,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.00.20-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.00.20-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.00.20-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.00.20-AM-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-02-23-at-12.00.21-AM.webp"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2856,11 +2595,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3297-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3297-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3300-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3298-scaled.jpg"
+      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2883,12 +2620,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 85000,
     "rating": 4.7,
     "reviewCount": 48,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3290-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3290-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3295-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3292-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3293-scaled.jpg"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2911,12 +2645,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3252-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3252-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3254-1-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3255-1-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3253-1-scaled.jpg"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2939,12 +2670,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3261-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3261-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3264-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3262-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3263-scaled.jpg"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2967,12 +2695,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 51000,
     "rating": 4.7,
     "reviewCount": 29,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3271-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3271-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3277-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3278-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3275-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2995,12 +2720,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3256-1-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3256-1-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3257-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3253-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3258-scaled.jpg"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3023,12 +2745,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 75000,
     "rating": 4.7,
     "reviewCount": 59,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3316-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3316-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3286-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3287-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3315-scaled.jpg"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3051,12 +2770,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 62000,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3237-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3237-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3238-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3239-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3241-scaled.jpg"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3079,12 +2795,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 48000,
     "rating": 4.7,
     "reviewCount": 37,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3794-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3794-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3795-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3796-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3798-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3107,12 +2820,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 32000,
     "rating": 4.7,
     "reviewCount": 64,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_4217.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_4217.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_4215-1.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_4218.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_4216.jpg"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3135,11 +2845,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3135-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3135-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3136-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3137-scaled.jpg"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3162,12 +2870,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3106-2-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3106-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3108-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3456-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3109-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3190,12 +2895,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3125-1-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3125-1-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3127-1-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3128-1-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3130-1-scaled.jpg"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3218,11 +2920,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 30000,
     "rating": 4.6,
     "reviewCount": 38,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3123-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3123-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3122-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3124-scaled.jpg"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3245,11 +2945,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24999,
     "rating": 4.6,
     "reviewCount": 66,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.52.27-AM.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.52.27-AM.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.52.26-AM-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/WhatsApp-Image-2025-12-20-at-12.52.27-AM-1.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3272,11 +2970,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3082-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3082-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/9dbf7a22-1098-4e23-af68-6908ccb47a74-2.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/80892781-b121-4af3-b6be-d85d8bd862ea-2.jpg"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3299,11 +2995,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/808058fcb6ba440caa964ab3cdaba1a1.avif",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/808058fcb6ba440caa964ab3cdaba1a1.avif",
-      "https://mikcameras.in/wp-content/uploads/2026/02/323faec577e143679d6c1188008ede7e.avif",
-      "https://mikcameras.in/wp-content/uploads/2026/02/cf1608f2b3db4687a1e5365ee5b00ee1.avif"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3326,10 +3020,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/47530-485x485-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/47530-485x485-1.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/02/47532-485x485-1.webp"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3352,11 +3045,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3810-2-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3810-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3812-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3813-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3379,14 +3070,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 67000,
     "rating": 4.7,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/UP-7014824N-252834502.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/UP-7014824N-252834502.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/17092026-13738.jpeg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/UP-7014824N-252834502_2.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/17092026-13739.jpeg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/UP-7014824N-252834502_1.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/17092026-13740.jpeg"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3409,9 +3095,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3243-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3243-scaled.jpg"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3434,13 +3120,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 60000,
     "rating": 4.7,
     "reviewCount": 52,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3508-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3508-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3510-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3503-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3502-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3513-scaled.jpg"
+      "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3463,12 +3145,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3392-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3392-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3393-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3395-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3396-scaled.jpg"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3491,12 +3170,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3478-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3478-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3475-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3474-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3473-scaled.jpg"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3519,13 +3195,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3492-2-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3492-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3488-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3487-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3489-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3490-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3548,13 +3220,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3483-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3483-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3484-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3480-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3479-1-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3485-scaled.jpg"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3577,13 +3245,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3446-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3446-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3450-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3448-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3449-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3447-scaled.jpg"
+      "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3606,12 +3270,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3468-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3468-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3469-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3470-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3471-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3634,12 +3295,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3397-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3397-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3399-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3401-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3403-scaled.jpg"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3662,12 +3320,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3636-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3636-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3638-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3640-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3639-scaled.jpg"
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3690,12 +3345,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3623-2-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1495121553079-4c61bcce1894?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3623-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3622-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3624-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3625-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1495121553079-4c61bcce1894?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3718,10 +3370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3496-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3496-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3101-scaled.jpg"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3744,9 +3395,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-01-03-at-4.31.03-PM-2-300x300-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-01-03-at-4.31.03-PM-2-300x300-1.webp"
+      "https://images.unsplash.com/photo-1607462109225-6b64ae2dd3cb?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3769,11 +3420,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3747.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3747.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3746.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3742-scaled.jpg"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3796,12 +3445,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3751-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3751-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3749-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3752-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3750-scaled.jpg"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "2 Years Official Warranty",
@@ -3824,16 +3470,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 100000,
     "rating": 4.7,
     "reviewCount": 55,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3775-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3775-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3777-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3780-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3783-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3782-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3785-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3786-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3787-scaled.jpg"
+      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "2 Years Official Warranty",
@@ -3856,12 +3495,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3794-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3794-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3795-2-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3796-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3798-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1519638831568-d9897f54ed69?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3884,11 +3520,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3810-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3810-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3812-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3813-scaled.jpg"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3911,12 +3545,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3822-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3822-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3823-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3824-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3825-scaled.jpg"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3939,13 +3570,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3880.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3880.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3879.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3878.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3877.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3881.webp"
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3968,12 +3595,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3788-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3788-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3791-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3790-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3789-scaled.jpg"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3996,11 +3620,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 9500,
     "rating": 4.6,
     "reviewCount": 30,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3840-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3840-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3842.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3843-scaled.jpg"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -4023,9 +3645,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 15000,
     "rating": 4.6,
     "reviewCount": 31,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-01-13-at-7.13.53-PM-300x300-1.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/WhatsApp-Image-2026-01-13-at-7.13.53-PM-300x300-1.webp"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -4048,12 +3670,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3846-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3846-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3847-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3848-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3849-2-scaled.jpg"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -4076,12 +3695,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3852-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3852-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3853-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3849-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3854-scaled.jpg"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -4104,11 +3720,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 22000,
     "rating": 4.6,
     "reviewCount": 28,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3836-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3836-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3838-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3839-scaled.jpg"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -4131,11 +3745,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3857-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3857-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3858-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3859-scaled.jpg"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -4158,11 +3770,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3863-scaled.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3863-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3861-scaled.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3860-scaled.jpg"
+      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -4185,11 +3795,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 65000,
     "rating": 4.7,
     "reviewCount": 70,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3753.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3753.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3754.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3755.jpg"
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -4212,13 +3820,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3886.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3886.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3887.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3889.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3888.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/02/IMG_3890.jpg"
+      "https://images.unsplash.com/photo-1500634245200-e5245c7574ef?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -4241,12 +3845,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6617.webp",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6617.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6618-2.jpg",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6616-2.webp",
-      "https://mikcameras.in/wp-content/uploads/2026/09/IMG_6615.jpg"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
