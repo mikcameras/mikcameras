@@ -68,9 +68,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -93,9 +93,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 7000,
     "rating": 4.6,
     "reviewCount": 68,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -118,8 +118,10 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8500,
     "rating": 4.6,
     "reviewCount": 64,
-    "imageUrl": "/products/lenses-1.jpg",
+    "imageUrl": "/products/canon-40mm-1.jpg",
     "images": [
+      "/products/canon-40mm-1.jpg",
+      "/products/canon-40mm-2.jpg",
       "/products/lenses-1.jpg"
     ],
     "inStock": true,
@@ -143,9 +145,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8500,
     "rating": 4.6,
     "reviewCount": 64,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -243,9 +245,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 38500,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -318,9 +320,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -468,9 +470,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16000,
     "rating": 4.6,
     "reviewCount": 44,
-    "imageUrl": "/products/tripods-1.jpg",
+    "imageUrl": "/products/drones-2.jpg",
     "images": [
-      "/products/tripods-1.jpg"
+      "/products/drones-2.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -1343,9 +1345,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1368,9 +1370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1418,9 +1420,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1443,9 +1445,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1943,9 +1945,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 10000,
     "rating": 4.6,
     "reviewCount": 60,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1968,9 +1970,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2018,9 +2020,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16500,
     "rating": 4.6,
     "reviewCount": 27,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2043,9 +2045,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2168,9 +2170,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2193,9 +2195,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2243,9 +2245,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2318,9 +2320,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2343,9 +2345,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 9500,
     "rating": 4.6,
     "reviewCount": 30,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2393,9 +2395,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -2418,9 +2420,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 38500,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2468,9 +2470,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -2993,9 +2995,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3018,9 +3020,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3293,9 +3295,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3343,9 +3345,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/tripods-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/tripods-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3368,9 +3370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3518,9 +3520,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3543,9 +3545,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3618,9 +3620,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 9500,
     "rating": 4.6,
     "reviewCount": 30,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3668,9 +3670,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3693,9 +3695,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3743,9 +3745,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "/products/dslr-4.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-4.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3768,9 +3770,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3843,9 +3845,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "/products/dslr-3.jpg",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "/products/dslr-3.jpg"
+      "/products/lenses-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
