@@ -24,7 +24,7 @@ export default function AboutPage() {
     '@type': 'LocalBusiness',
     name: "Mi King's DSLR Camera Shop",
     alternateName: "MI KINGS ENTERPRISES",
-    image: 'https://mikcameras.in/wp-content/uploads/2026/06/mi-kings-logo.png',
+    image: '/brand-logo.png',
     '@id': 'https://mikcameras.in/#store',
     url: 'https://mikcameras.in',
     telephone: '+919032285420',
