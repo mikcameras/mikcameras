@@ -43,9 +43,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -68,9 +68,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -93,9 +93,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 7000,
     "rating": 4.6,
     "reviewCount": 68,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -118,11 +118,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8500,
     "rating": 4.6,
     "reviewCount": 64,
-    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Canon_EF_40mm_STM_lens_(clean).JPG",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://upload.wikimedia.org/wikipedia/commons/7/70/Canon_EF_40mm_STM_lens_(clean).JPG",
-      "https://upload.wikimedia.org/wikipedia/commons/8/8e/Canon_EF_40mm_with_cap.jpg",
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -145,9 +143,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8500,
     "rating": 4.6,
     "reviewCount": 64,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -170,9 +168,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 70000,
     "rating": 4.7,
     "reviewCount": 41,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": false,
     "warranty": "2 Years Official Warranty",
@@ -195,9 +193,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -220,9 +218,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -245,9 +243,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 38500,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -270,9 +268,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -295,9 +293,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -320,9 +318,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -345,9 +343,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -370,9 +368,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -395,9 +393,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 100000,
     "rating": 4.7,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -420,9 +418,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 70000,
     "rating": 4.7,
     "reviewCount": 41,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -445,9 +443,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -470,9 +468,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16000,
     "rating": 4.6,
     "reviewCount": 44,
-    "imageUrl": "https://images.unsplash.com/photo-1495121553079-4c61bcce1894?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/tripods-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1495121553079-4c61bcce1894?auto=format&fit=crop&w=800&q=80"
+      "/products/tripods-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -495,9 +493,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -520,9 +518,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -545,9 +543,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -570,9 +568,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -595,9 +593,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 21000,
     "rating": 4.6,
     "reviewCount": 62,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -620,9 +618,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 30000,
     "rating": 4.6,
     "reviewCount": 38,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -645,9 +643,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -670,9 +668,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -695,9 +693,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 85000,
     "rating": 4.7,
     "reviewCount": 48,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -720,9 +718,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -745,9 +743,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -770,9 +768,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 51000,
     "rating": 4.7,
     "reviewCount": 29,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -795,9 +793,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 49500,
     "rating": 4.7,
     "reviewCount": 33,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -820,9 +818,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -845,9 +843,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 75000,
     "rating": 4.7,
     "reviewCount": 59,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -870,9 +868,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24000,
     "rating": 4.6,
     "reviewCount": 54,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -895,9 +893,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 62000,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -920,9 +918,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 48000,
     "rating": 4.7,
     "reviewCount": 37,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -945,9 +943,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 32000,
     "rating": 4.7,
     "reviewCount": 64,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -970,9 +968,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 21000,
     "rating": 4.6,
     "reviewCount": 62,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -995,9 +993,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 19000,
     "rating": 4.6,
     "reviewCount": 36,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1020,9 +1018,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28500,
     "rating": 4.6,
     "reviewCount": 42,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1045,9 +1043,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 21000,
     "rating": 4.6,
     "reviewCount": 62,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1070,9 +1068,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1095,9 +1093,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1120,9 +1118,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1145,9 +1143,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1170,9 +1168,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1195,9 +1193,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 42000,
     "rating": 4.7,
     "reviewCount": 53,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1220,9 +1218,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 30000,
     "rating": 4.6,
     "reviewCount": 38,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1245,9 +1243,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 22000,
     "rating": 4.6,
     "reviewCount": 28,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1270,9 +1268,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1295,9 +1293,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1320,9 +1318,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24999,
     "rating": 4.6,
     "reviewCount": 66,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1345,9 +1343,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1370,9 +1368,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1395,9 +1393,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1420,9 +1418,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1445,9 +1443,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1470,9 +1468,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 67000,
     "rating": 4.7,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1495,9 +1493,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1520,9 +1518,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1545,9 +1543,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 23000,
     "rating": 4.6,
     "reviewCount": 41,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1570,9 +1568,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1595,9 +1593,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1620,9 +1618,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 60000,
     "rating": 4.7,
     "reviewCount": 52,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -1645,9 +1643,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1670,9 +1668,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1695,9 +1693,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 10000,
     "rating": 4.6,
     "reviewCount": 60,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1720,9 +1718,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1745,9 +1743,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1770,9 +1768,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24000,
     "rating": 4.6,
     "reviewCount": 54,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1795,9 +1793,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 42000,
     "rating": 4.7,
     "reviewCount": 53,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1820,9 +1818,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24000,
     "rating": 4.6,
     "reviewCount": 54,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1845,9 +1843,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 23000,
     "rating": 4.6,
     "reviewCount": 41,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1870,9 +1868,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1895,9 +1893,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1920,9 +1918,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16000,
     "rating": 4.6,
     "reviewCount": 44,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1945,9 +1943,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 10000,
     "rating": 4.6,
     "reviewCount": 60,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1970,9 +1968,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1995,9 +1993,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2020,9 +2018,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16500,
     "rating": 4.6,
     "reviewCount": 27,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2045,9 +2043,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2070,9 +2068,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 65000,
     "rating": 4.7,
     "reviewCount": 70,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2095,9 +2093,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2120,9 +2118,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2145,9 +2143,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2170,9 +2168,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2195,9 +2193,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2220,9 +2218,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2245,9 +2243,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2270,9 +2268,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2295,9 +2293,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2320,9 +2318,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2345,9 +2343,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 9500,
     "rating": 4.6,
     "reviewCount": 30,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2370,9 +2368,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 10000,
     "rating": 4.6,
     "reviewCount": 60,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2395,9 +2393,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -2420,9 +2418,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 38500,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2445,9 +2443,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2470,9 +2468,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -2495,9 +2493,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 100000,
     "rating": 4.7,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2520,9 +2518,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 70000,
     "rating": 4.7,
     "reviewCount": 41,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2545,9 +2543,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2570,9 +2568,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2595,9 +2593,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2620,9 +2618,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 85000,
     "rating": 4.7,
     "reviewCount": 48,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2645,9 +2643,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2670,9 +2668,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2695,9 +2693,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 51000,
     "rating": 4.7,
     "reviewCount": 29,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2720,9 +2718,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 28000,
     "rating": 4.6,
     "reviewCount": 59,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2745,9 +2743,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 75000,
     "rating": 4.7,
     "reviewCount": 59,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2770,9 +2768,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 62000,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2795,9 +2793,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 48000,
     "rating": 4.7,
     "reviewCount": 37,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -2820,9 +2818,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 32000,
     "rating": 4.7,
     "reviewCount": 64,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2845,9 +2843,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2870,9 +2868,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2895,9 +2893,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -2920,9 +2918,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 30000,
     "rating": 4.6,
     "reviewCount": 38,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2945,9 +2943,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 24999,
     "rating": 4.6,
     "reviewCount": 66,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2970,9 +2968,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2995,9 +2993,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3020,9 +3018,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3045,9 +3043,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3070,9 +3068,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 67000,
     "rating": 4.7,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3095,9 +3093,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 39500,
     "rating": 4.7,
     "reviewCount": 44,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3120,9 +3118,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 60000,
     "rating": 4.7,
     "reviewCount": 52,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3145,9 +3143,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 35000,
     "rating": 4.7,
     "reviewCount": 56,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3170,9 +3168,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3195,9 +3193,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3220,9 +3218,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 25000,
     "rating": 4.6,
     "reviewCount": 67,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3245,9 +3243,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/drones-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=800&q=80"
+      "/products/drones-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3270,9 +3268,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3295,9 +3293,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3320,9 +3318,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 40000,
     "rating": 4.7,
     "reviewCount": 27,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3345,9 +3343,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3370,9 +3368,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3395,9 +3393,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3420,9 +3418,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3445,9 +3443,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 50000,
     "rating": 4.7,
     "reviewCount": 63,
-    "imageUrl": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-2.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-2.jpg"
     ],
     "inStock": false,
     "warranty": "2 Years Official Warranty",
@@ -3470,9 +3468,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 100000,
     "rating": 4.7,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": false,
     "warranty": "2 Years Official Warranty",
@@ -3495,9 +3493,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3520,9 +3518,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3545,9 +3543,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3570,9 +3568,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 55000,
     "rating": 4.7,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-1.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3595,9 +3593,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 45000,
     "rating": 4.7,
     "reviewCount": 45,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3620,9 +3618,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 9500,
     "rating": 4.6,
     "reviewCount": 30,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3645,9 +3643,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 15000,
     "rating": 4.6,
     "reviewCount": 31,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3670,9 +3668,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3695,9 +3693,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3720,9 +3718,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 22000,
     "rating": 4.6,
     "reviewCount": 28,
-    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/lenses-1.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
+      "/products/lenses-1.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3745,9 +3743,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3770,9 +3768,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3795,9 +3793,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 65000,
     "rating": 4.7,
     "reviewCount": 70,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": true,
     "warranty": "2 Years Official Warranty",
@@ -3820,9 +3818,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 20000,
     "rating": 4.6,
     "reviewCount": 49,
-    "imageUrl": "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-4.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1516724562728-afc824a36e84?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-4.jpg"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3845,9 +3843,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "/products/dslr-3.jpg",
     "images": [
-      "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?auto=format&fit=crop&w=800&q=80"
+      "/products/dslr-3.jpg"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
