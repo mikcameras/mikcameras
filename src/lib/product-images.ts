@@ -1,14 +1,12 @@
 export const FALLBACK_CATEGORY_IMAGES: Record<string, string> = {
-  lenses: '/products/lenses-1.jpg',
-  dslr: '/products/dslr-1.jpg',
-  mirrorless: '/products/dslr-2.jpg',
-  drones: '/products/drones-1.jpg',
-  tripods: '/products/tripods-1.jpg',
-  lighting: '/products/lighting-1.jpg',
-  bags: '/products/bags-1.jpg',
-  audio: '/products/audio-1.jpg',
-  gimbals: '/products/drones-2.jpg',
-  accessories: '/products/dslr-4.jpg',
+  lenses: 'https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=600&q=80',
+  dslr: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
+  mirrorless: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
+  drones: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
+  tripods: 'https://images.unsplash.com/photo-1495121553079-4c61bcce1894?auto=format&fit=crop&w=600&q=80',
+  lighting: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80',
+  bags: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80',
+  audio: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80',
 };
 
 export function getFallbackProductImage(category?: string): string {
