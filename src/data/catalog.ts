@@ -68,9 +68,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -320,9 +320,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -1370,9 +1370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14000,
     "rating": 4.6,
     "reviewCount": 65,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1420,9 +1420,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1920,9 +1920,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16000,
     "rating": 4.6,
     "reviewCount": 44,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -1970,9 +1970,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2020,9 +2020,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 16500,
     "rating": 4.6,
     "reviewCount": 27,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2170,9 +2170,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2220,9 +2220,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2320,9 +2320,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 6000,
     "rating": 4.6,
     "reviewCount": 55,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2370,9 +2370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 10000,
     "rating": 4.6,
     "reviewCount": 60,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2420,9 +2420,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 38500,
     "rating": 4.7,
     "reviewCount": 31,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -2470,9 +2470,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 14500,
     "rating": 4.6,
     "reviewCount": 48,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -2970,9 +2970,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3020,9 +3020,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 13000,
     "rating": 4.6,
     "reviewCount": 52,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3370,9 +3370,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 12000,
     "rating": 4.6,
     "reviewCount": 39,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3520,9 +3520,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3620,9 +3620,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 9500,
     "rating": 4.6,
     "reviewCount": 30,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3670,9 +3670,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 8000,
     "rating": 4.6,
     "reviewCount": 34,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
@@ -3720,9 +3720,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 22000,
     "rating": 4.6,
     "reviewCount": 28,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": false,
     "warranty": "1 Year Store Warranty",
@@ -3770,9 +3770,9 @@ export const INITIAL_PRODUCTS: Product[] = [
     "salePrice": 17000,
     "rating": 4.6,
     "reviewCount": 57,
-    "imageUrl": "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80",
+    "imageUrl": "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80",
     "images": [
-      "https://images.unsplash.com/photo-1580910051074-3eb694886505?auto=format&fit=crop&w=800&q=80"
+      "https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=800&q=80"
     ],
     "inStock": true,
     "warranty": "1 Year Store Warranty",
