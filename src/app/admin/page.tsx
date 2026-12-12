@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { getFallbackProductImage } from '@/lib/product-images';
 import {
   Package,
   Users,
@@ -518,6 +519,9 @@ export default function AdminDashboardPage() {
                                       alt={it.name}
                                       fill
                                       className="object-contain p-0.5"
+                                      onError={(e) => {
+                                        e.currentTarget.src = getFallbackProductImage();
+                                      }}
                                     />
                                   </div>
                                 )}

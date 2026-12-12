@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useCart } from '@/context/CartContext';
 import { formatINR } from '@/lib/utils';
+import { getFallbackProductImage } from '@/lib/product-images';
 import { ShieldCheck, ArrowRight, CheckCircle2, Loader2, Download, FileText, Printer } from 'lucide-react';
 import { createSupabaseOrder } from '@/lib/supabase-service';
 import { CustomerInvoiceModal, InvoiceData } from '@/components/invoice/CustomerInvoiceModal';
@@ -329,7 +330,15 @@ export default function CheckoutPage() {
             {cart.map(({ product, quantity }) => (
               <div key={product.id} className="py-3 flex gap-3 items-center">
                 <div className="relative w-12 h-12 rounded-lg overflow-hidden bg-transparent shrink-0 border border-stone-200/80 dark:border-[#2e2a25] flex items-center justify-center p-0.5">
-                  <Image src={product.imageUrl} alt={product.name} fill className="object-contain" />
+                  <Image
+                    src={product.imageUrl}
+                    alt={product.name}
+                    fill
+                    className="object-contain"
+                    onError={(e) => {
+                      e.currentTarget.src = getFallbackProductImage(product.category);
+                    }}
+                  />
                 </div>
                 <div className="flex-1 min-w-0">
                   <h4 className="text-xs font-semibold text-stone-900 dark:text-white truncate">{product.name}</h4>

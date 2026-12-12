@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { Heart, ShoppingBag, Star, ChevronLeft, ChevronRight, MessageSquare } from 'lucide-react';
 import { Product } from '@/data/catalog';
 import { formatINR } from '@/lib/utils';
+import { getFallbackProductImage } from '@/lib/product-images';
 import { useCart } from '@/context/CartContext';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -49,24 +50,12 @@ export function ProductCard({ product }: { product: Product }) {
     setCurrentImgIndex(idx);
   };
 
-  const FALLBACK_CATEGORY_IMAGES: Record<string, string> = {
-    lenses: 'https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=600&q=80',
-    dslr: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
-    mirrorless: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80',
-    drones: 'https://images.unsplash.com/photo-1527977966376-1c8408f9f108?auto=format&fit=crop&w=600&q=80',
-    tripods: 'https://images.unsplash.com/photo-1495121553079-4c61bcce1894?auto=format&fit=crop&w=600&q=80',
-    lighting: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80',
-    bags: 'https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80',
-    audio: 'https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80',
-  };
-
   const handleImageError = () => {
     // Try next image in list if available
     if (currentImgIndex + 1 < imageList.length) {
       setCurrentImgIndex((prev) => prev + 1);
     } else {
-      const fallback = FALLBACK_CATEGORY_IMAGES[product.category] || FALLBACK_CATEGORY_IMAGES.dslr;
-      setCurrentImgSrc(fallback);
+      setCurrentImgSrc(getFallbackProductImage(product.category));
     }
   };
 

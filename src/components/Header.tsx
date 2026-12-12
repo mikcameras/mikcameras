@@ -22,6 +22,7 @@ import {
   Tag,
 } from 'lucide-react';
 import { INITIAL_PRODUCTS, Product } from '@/data/catalog';
+import { getFallbackProductImage } from '@/lib/product-images';
 import { useCart } from '@/context/CartContext';
 import { formatINR } from '@/lib/utils';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -189,6 +190,9 @@ export function Header() {
                       alt={p.name}
                       fill
                       className="object-contain p-0.5"
+                      onError={(e) => {
+                        e.currentTarget.src = getFallbackProductImage(p.category);
+                      }}
                     />
                   </div>
 
@@ -548,7 +552,15 @@ export function Header() {
                         className="flex gap-4 p-3 bg-stone-50 dark:bg-[#110f0d] border border-stone-200 dark:border-[#2e2a25] rounded-xl"
                       >
                         <div className="relative w-16 h-16 rounded-lg overflow-hidden bg-transparent shrink-0 border border-stone-200/80 dark:border-[#2e2a25] flex items-center justify-center p-1">
-                          <Image src={product.imageUrl} alt={product.name} fill className="object-contain p-0.5" />
+                          <Image
+                            src={product.imageUrl}
+                            alt={product.name}
+                            fill
+                            className="object-contain p-0.5"
+                            onError={(e) => {
+                              e.currentTarget.src = getFallbackProductImage(product.category);
+                            }}
+                          />
                         </div>
                         <div className="flex-1 min-w-0">
                           <h4 className="text-sm font-medium text-stone-900 dark:text-white truncate">{product.name}</h4>

@@ -5,6 +5,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { useCart } from '@/context/CartContext';
 import { formatINR } from '@/lib/utils';
+import { getFallbackProductImage } from '@/lib/product-images';
 import {
   ShoppingBag,
   Trash2,
@@ -83,6 +84,9 @@ export default function CartPage() {
                   alt={product.name}
                   fill
                   className="object-contain p-1.5"
+                  onError={(e) => {
+                    e.currentTarget.src = getFallbackProductImage(product.category);
+                  }}
                 />
               </div>
 
